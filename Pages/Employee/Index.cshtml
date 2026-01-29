@@ -1,0 +1,36 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Employees";
+}
+
+<div class="container mt-5">
+    <div class="d-flex justify-content-between mb-3">
+        <h2>Employee Management</h2>
+        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#createEmployeeModal">
+            Add Employee
+        </button>
+    </div>
+
+    <table class="table table-striped table-bordered">
+        <thead class="table-dark">
+            <tr>
+                <th>Full Name</th>
+                <th>Position</th>
+                <th>Email</th>
+                <th>Birth Date</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="employeeTableBody"></tbody>
+    </table>
+</div>
+
+<!-- Modal -->
+<partial name="Employee/_CreateEmployeeModal" />
+<partial name="Employee/_EditEmployeeModal" />
+<partial name="Employee/_ViewEmployeeModal" />
+
+@section Scripts {
+    <script src="~/js/Employee/Employee.js" asp-append-version="true"></script>
+}

@@ -1,0 +1,43 @@
+﻿<div class="modal fade" id="editEmployeeModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Edit Employee</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+                <input type="hidden" id="editEmployeeId" />
+
+                <div class="row g-3">
+                    <div class="col-md-4">
+                        <input id="editFirstName" class="form-control" />
+                    </div>
+                    <div class="col-md-4">
+                        <input id="editMiddleName" class="form-control" />
+                    </div>
+                    <div class="col-md-4">
+                        <input id="editLastName" class="form-control" />
+                    </div>
+
+                    <div class="col-md-6">
+                        <input id="editPosition" class="form-control" />
+                    </div>
+
+                    <div class="col-md-6">
+                        <input id="editEmail" class="form-control" />
+                    </div>
+
+                    <div class="col-md-6">
+                        <input id="editBirthDate" type="date" class="form-control" />
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                <button class="btn btn-sm btn-info" id="editEmployee" onclick="updateEmployee()">Update</button>
+            </div>
+        </div>
+    </div>
+</div>
